@@ -88,15 +88,20 @@
   <img src="https://streak-stats.demolab.com?user=Kritartha24&theme=tokyonight&hide_border=true&background=0D1117&ring=00f2fe&fire=6a11cb&currStreakLabel=00f2fe" />
 </div>
 
+<div align="center">
+  <br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kritartha24&bg_color=0D1117&color=00f2fe&line=6a11cb&point=ffffff&area=true&hide_border=true" width="95%" />
+</div>
+
 ---
 
 ## 🧠 Developer Snapshot
 
 <details>
 <summary><b>Click to view my coding persona (Python snippet)</b></summary>
+<br/>
 
-```python
-class Kritartha:
+<pre><code>class Kritartha:
     def __init__(self):
         self.username = "Kritartha24"
         self.role     = "Python & Web Developer"
@@ -106,4 +111,20 @@ class Kritartha:
         self.motto    = "Build fast. Ship clean. Keep evolving."
 
     def current_goal(self):
-        return "Building tools that solve real problems & sharing the journey."
+        return "Building tools that solve real problems & sharing the journey."</code></pre>
+
+</details>
+
+---
+
+<div align="center">
+
+### 🌐 Connect With Me
+<a href="https://www.youtube.com/channel/UCaSSDy-2xwXQZMhMaScaKA"><b>YouTube</b></a> •
+<a href="https://www.tiktok.com/@kritartha24"><b>TikTok (@kritartha24)</b></a> •
+<a href="https://www.instagram.com/kritartha24.official"><b>Instagram</b></a> •
+<a href="https://github.com/Kritartha24"><b>GitHub</b></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00f2fe&height=90&section=footer" width="100%" />
