@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00f2fe&height=170&section=header&text=KRITARTHA%2024&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Developer%20%E2%80%A2%20Creator%20%E2%80%A2%2024THVENTURE&descAlignY=56&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00f2fe&height=175&section=header&text=KRITARTHA%2024&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Python%20Developer%20%E2%80%A2%20Web%20Developer%20%E2%80%A2%2024THVENTURE&descAlignY=56&descSize=16" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00F2FE&center=true&vCenter=true&width=620&lines=Python+%26+JavaScript+Developer;Building+Tools+Under+24THVENTURE;Creator+of+timeslot+%26+GTA-SA;Turning+Ideas+Into+Clean+Code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00F2FE&center=true&vCenter=true&width=650&lines=Python+Developer+%26+Web+Developer;Building+Backend+Logic+%26+Modern+Web+Apps;Creator+of+timeslot+%26+GTA-SA;Turning+Ideas+Into+Clean%2C+Working+Code" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -26,13 +26,14 @@
 
 ---
 
-<table align="center" width="100%" style="border: none;">
+<table align="center" width="100%">
 <tr>
 <td width="55%" valign="top">
 
 ### ⚡ Who Am I?
+- 🐍 **Python Developer** — building automation scripts, utilities & backend logic
+- 🌐 **Web Developer** — crafting responsive, interactive front-end experiences
 - 🏢 Building & experimenting under **24THVENTURE**
-- 💻 Focused on **Python automation, JavaScript & interactive web apps**
 - 🚀 Creator of **[timeslot](https://github.com/Kritartha24/timeslot)** & **[GTA-SA](https://github.com/Kritartha24/GTA-SA)**
 - 🎯 Goal: **Ship fast, write clean code, and build tools that actually get used.**
 
@@ -95,10 +96,19 @@
 class Kritartha:
     def __init__(self):
         self.username = "Kritartha24"
+        self.role     = "Python & Web Developer"
         self.venture  = "24THVENTURE"
-        self.stack    = ["Python", "JavaScript", "HTML/CSS"]
+        self.stack    = ["Python", "JavaScript", "HTML", "CSS"]
         self.focus    = ["Web Apps", "Automation", "Interactive Projects"]
         self.motto    = "Build fast. Ship clean. Keep evolving."
 
     def current_goal(self):
         return "Building tools that solve real problems & sharing the journey."
+<div align="center">
+🌐 Connect With Me
+
+<a href="https://www.youtube.com/channel/UCaSSDy-2xwXQZMhMaScaKA"><b>YouTube</b></a> •
+<a href="https://www.tiktok.com/@kritartha24"><b>TikTok (@kritartha24)</b></a> •
+<a href="https://www.instagram.com/kritartha24.official"><b>Instagram</b></a> •
+<a href="https://github.com/Kritartha24"><b>GitHub</b></a>
+</div><img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00f2fe&height=90&section=footer" width="100%" /> ```
