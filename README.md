@@ -1,13 +1,3 @@
-I checked your file and screenshots—there were **4 specific bugs** breaking the layout:
-
-1. **Unclosed Code Block & `<details>`:** In your text file, the closing ```` ``` ```` and `</details>` were missing, so your "Connect With Me" and footer wave got swallowed inside the Python block.
-2. **Typing SVG cut off (`Python De`):** The `%26` / `&` symbols inside the typing lines broke the SVG query string.
-3. **Broken Project Cards ("User Repository Not found"):** `Gita` and `KHANA24` are **Private** (lock icon on your profile), so `github-readme-stats` cannot fetch them and outputs error boxes. Also `CODE` was newly created/cached. Replacing them with custom neon project cards makes it **100% error-free**.
-4. **Table Borders:** GitHub strips `style="border: none;"` for security, so raw HTML tables always show default boxes.
-
-Here is the **clean, fully fixed, error-free `README.md`**:
-
-```markdown
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00f2fe&height=175&section=header&text=KRITARTHA%2024&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Python%20Developer%20%E2%80%A2%20Web%20Developer%20%E2%80%A2%2024THVENTURE&descAlignY=56&descSize=16" width="100%" />
@@ -117,21 +107,3 @@ class Kritartha:
 
     def current_goal(self):
         return "Building tools that solve real problems & sharing the journey."
-```
-
-</details>
-
----
-
-<div align="center">
-
-### 🌐 Connect With Me
-<a href="https://www.youtube.com/channel/UCaSSDy-2xwXQZMhMaScaKA"><b>YouTube</b></a> •
-<a href="https://www.tiktok.com/@kritartha24"><b>TikTok (@kritartha24)</b></a> •
-<a href="https://www.instagram.com/kritartha24.official"><b>Instagram</b></a> •
-<a href="https://github.com/Kritartha24"><b>GitHub</b></a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:2575fc,100:00f2fe&height=90&section=footer" width="100%" />
-```
