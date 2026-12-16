@@ -34,6 +34,12 @@
 - 🚀 Creator of **[timeslot](https://github.com/Kritartha24/timeslot)** & **[GTA-SA](https://github.com/Kritartha24/GTA-SA)**
 - 🎯 Goal: **Ship fast, write clean code, and build tools that actually get used.**
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Automation%20%26%20Web%20Apps-6a11cb?style=for-the-badge&logo=target&logoColor=white" />
+  <img src="https://img.shields.io/badge/Studio-24THVENTURE-2575fc?style=for-the-badge&logo=rocket&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Building%20%26%20Shipping-00f2fe?style=for-the-badge&logo=githubactions&logoColor=black" />
+</p>
+
 ### 🧰 Tech Arsenal
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode&perline=7" />
@@ -86,11 +92,6 @@
 <div align="center">
   <br/>
   <img src="https://streak-stats.demolab.com?user=Kritartha24&theme=tokyonight&hide_border=true&background=0D1117&ring=00f2fe&fire=6a11cb&currStreakLabel=00f2fe" />
-</div>
-
-<div align="center">
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kritartha24&bg_color=0D1117&color=00f2fe&line=6a11cb&point=ffffff&area=true&hide_border=true" width="95%" />
 </div>
 
 ---
